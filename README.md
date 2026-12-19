@@ -12,10 +12,10 @@ after release 1.8.4.1 of January 2020).
 
 | Item | Value |
 |---|---|
-| Version | **1.9.0.1** (upstream master; last official release was 1.8.4.1) |
-| Package | `dist/MovingPictures-1.9.0.1-MP139.mpe1` - 344 payload files, 3.20 MB |
+| Version | **1.9.0.2** (upstream master; last official release was 1.8.4.1) |
+| Package | `dist/MovingPictures-1.9.0.2-MP139.mpe1` - 102 payload files, 2.28 MB |
 | Assemblies | `MovingPictures.dll`, `Cornerstone.dll`, `Cornerstone.MP.dll` - all AnyCPU |
-| Skin files | Titan (297 files) and 41 language files - upstream, unchanged |
+| Skin files | Titan plugin files (56 files) and 41 language files |
 | Config launcher | `Moving Pictures Config.exe` (upstream `.NET 4` build), copied to `%Base%` |
 
 Install via MediaPortal Configuration -> *Extensions -> File -> Install package*.
@@ -36,13 +36,19 @@ those skins (Titan Extended, aMPed, StreamedMP, ...).
 - NuGet restore (`MediaInfo.Native` / `MediaInfo.Wrapper` 19.4.0) is required
   before building.
 - No source code changes.
+- 1.9.0.2: the package no longer ships the 241 Titan skin files that belong to
+  the stock MediaPortal 1.39 Titan skin (older copies, including
+  `references.xml`, overwrote the 1.39 skin and broke Basic Home) and no longer
+  installs `NLog.dll` over the MediaPortal 1.39 assembly. The build script
+  `tools/convert_xmp2.py` filters both using `packaging/stock_titan_1.39.txt`.
+  `MovingPictures.dll` rebuilt at 1.9.0.2 (no source changes).
 
 ## Verification
 
 | Check | Result |
 |---|---|
 | Build x64 / x86 against 1.39 | Release build, 0 errors (MSBuild, Build Tools 18) |
-| Client x64 | `PluginManager: '...\MovingPictures.dll' file version: 1.9.0.1`, loaded, 0 errors |
+| Client x64 | `PluginManager: '...\MovingPictures.dll' file version: 1.9.0.2`, loaded, 0 errors |
 | Client x86 | same, loaded, 0 errors |
 
 ## Building and packaging
@@ -52,7 +58,7 @@ nuget.exe install MovingPictures/packages.config -OutputDirectory packages
 msbuild MovingPictures/MovingPictures.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCPU
 ilmerge /out:tmp\MovingPictures.dll MovingPictures.dll CookComputing.XmlRpcV2.dll /target:dll /targetplatform:v4
 ilmerge /out:tmp\Cornerstone.dll Cornerstone.dll Lucene.Net.dll /target:dll /targetplatform:v4
-python tools/convert_xmp2.py Setup/MovingPictures-Native.xmp2 packaging/template.xml 1.9.0.1
+python tools/convert_xmp2.py Setup/MovingPictures-Native.xmp2 packaging/template.xml 1.9.0.2
 MpeIndex packaging/template.xml packaging/indexed.xml
 python tools/package.py
 ```

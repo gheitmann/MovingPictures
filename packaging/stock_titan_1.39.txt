@@ -1,0 +1,244 @@
+# Titan skin files that already exist in the MediaPortal 1.39 stock Titan skin.
+# The package must not ship these copies: they would overwrite the 1.39 skin files
+# (older references.xml breaks BasicHome). Only plugin-specific Titan files are installed.
+dialoggeneralrating.xml
+dialogpincode.xml
+media/certification/0.png
+media/certification/10.png
+media/certification/11.png
+media/certification/12.png
+media/certification/12a.png
+media/certification/14.png
+media/certification/15.png
+media/certification/16.png
+media/certification/18+.png
+media/certification/18.png
+media/certification/6.png
+media/certification/g.png
+media/certification/m.png
+media/certification/nc-17.png
+media/certification/nr.png
+media/certification/pg-13.png
+media/certification/pg.png
+media/certification/r.png
+media/certification/r13.png
+media/certification/r15.png
+media/certification/r16.png
+media/certification/r18.png
+media/fanart_overlay_top.png
+media/logos/aspectratio/1.33.png
+media/logos/aspectratio/1.66.png
+media/logos/aspectratio/1.78.png
+media/logos/aspectratio/1.85.png
+media/logos/aspectratio/cam.png
+media/logos/aspectratio/fullscreen.png
+media/logos/aspectratio/widescreen.png
+media/logos/audio/0.png
+media/logos/audio/1.png
+media/logos/audio/2.0.png
+media/logos/audio/2.1.png
+media/logos/audio/2.png
+media/logos/audio/20.png
+media/logos/audio/3.1.png
+media/logos/audio/3.png
+media/logos/audio/4.1.png
+media/logos/audio/5.1.png
+media/logos/audio/6.1.png
+media/logos/audio/7.1.png
+media/logos/audio/7.png
+media/logos/audio/8.png
+media/logos/audio/9.1.png
+media/logos/audio/aac he-aac.png
+media/logos/audio/aac lc.png
+media/logos/audio/aac version 4 lc.png
+media/logos/audio/aac version 4 main.png
+media/logos/audio/aac.png
+media/logos/audio/ac-3 dolby digital.png
+media/logos/audio/ac-3 es matrix.png
+media/logos/audio/ac-3 es.png
+media/logos/audio/ac-3 ma.png
+media/logos/audio/ac-3 truehd.png
+media/logos/audio/ac-3.png
+media/logos/audio/ac-3plus.png
+media/logos/audio/ac3.png
+media/logos/audio/amr.png
+media/logos/audio/dca.png
+media/logos/audio/defaultsound.png
+media/logos/audio/dolbydigital.png
+media/logos/audio/dolbydigitalplus.png
+media/logos/audio/dolbypro.png
+media/logos/audio/dolbytruehd.png
+media/logos/audio/dtmsa-1.png
+media/logos/audio/dts 96.png
+media/logos/audio/dts 96_24.png
+media/logos/audio/dts es 96_24.png
+media/logos/audio/dts es discrete.png
+media/logos/audio/dts es matrix.png
+media/logos/audio/dts es.png
+media/logos/audio/dts hra.png
+media/logos/audio/dts ma.png
+media/logos/audio/dts.png
+media/logos/audio/dts9624.png
+media/logos/audio/dts_96_24.png
+media/logos/audio/dtsex.png
+media/logos/audio/dtshd.png
+media/logos/audio/dtshd_hra.png
+media/logos/audio/dtshd_ma.png
+media/logos/audio/dtshra.png
+media/logos/audio/dtsma.png
+media/logos/audio/dtsx.png
+media/logos/audio/e-ac-3.png
+media/logos/audio/eac3 atmos.png
+media/logos/audio/eac3.png
+media/logos/audio/eac3atmos.png
+media/logos/audio/flac.png
+media/logos/audio/mono.png
+media/logos/audio/mp1.png
+media/logos/audio/mp2.png
+media/logos/audio/mp3.png
+media/logos/audio/mpeg audio version 1 layer 2.png
+media/logos/audio/mpeg audio version 1 layer 3.png
+media/logos/audio/opus.png
+media/logos/audio/pcm.png
+media/logos/audio/quicktime.png
+media/logos/audio/ra.png
+media/logos/audio/realaudio.png
+media/logos/audio/stereo.png
+media/logos/audio/truehd.png
+media/logos/audio/vorbis.png
+media/logos/audio/wma.png
+media/logos/audio/wmahd.png
+media/logos/audio/wmapro.png
+media/logos/resolution/1080.png
+media/logos/resolution/1080i.png
+media/logos/resolution/1080p.png
+media/logos/resolution/1440p.png
+media/logos/resolution/2160p.png
+media/logos/resolution/240.png
+media/logos/resolution/240p.png
+media/logos/resolution/360.png
+media/logos/resolution/360p.png
+media/logos/resolution/4320p.png
+media/logos/resolution/480.png
+media/logos/resolution/480p.png
+media/logos/resolution/4k.png
+media/logos/resolution/540.png
+media/logos/resolution/540p.png
+media/logos/resolution/576.png
+media/logos/resolution/576p.png
+media/logos/resolution/720.png
+media/logos/resolution/720i.png
+media/logos/resolution/720p.png
+media/logos/resolution/cam.png
+media/logos/resolution/hd 1080i.png
+media/logos/resolution/hd 1080p.png
+media/logos/resolution/hd 720.png
+media/logos/resolution/hd 720i.png
+media/logos/resolution/hd.png
+media/logos/resolution/hdready.png
+media/logos/resolution/hdtv.png
+media/logos/resolution/sd.png
+media/logos/resolution/uhd.png
+media/logos/source/bluray.png
+media/logos/source/dvd.png
+media/logos/video/20.png
+media/logos/video/3gp.png
+media/logos/video/3iv2.png
+media/logos/video/4k.png
+media/logos/video/asf.png
+media/logos/video/avc.png
+media/logos/video/avc1.png
+media/logos/video/avi.png
+media/logos/video/cam.png
+media/logos/video/default.png
+media/logos/video/div2.png
+media/logos/video/div3.png
+media/logos/video/div3_bak.png
+media/logos/video/divx 4.png
+media/logos/video/divx.png
+media/logos/video/dx50.png
+media/logos/video/flash.png
+media/logos/video/flv.png
+media/logos/video/fmp4.png
+media/logos/video/folder copy.png
+media/logos/video/h262.png
+media/logos/video/h263.png
+media/logos/video/h264.png
+media/logos/video/h265.png
+media/logos/video/hdmv.png
+media/logos/video/hevc.png
+media/logos/video/iso.png
+media/logos/video/m2ts.png
+media/logos/video/mkv.png
+media/logos/video/mov.png
+media/logos/video/mp1v.png
+media/logos/video/mp2v.png
+media/logos/video/mp4.png
+media/logos/video/mp4v.png
+media/logos/video/mpeg video version 1.png
+media/logos/video/mpeg video version 2.png
+media/logos/video/mpeg video version 4.png
+media/logos/video/mpeg video.png
+media/logos/video/mpeg-4 visual.png
+media/logos/video/mpeg1video.png
+media/logos/video/mpeg2.png
+media/logos/video/mpeg2video.png
+media/logos/video/mpeg4.png
+media/logos/video/mpeg4video.png
+media/logos/video/mpg4.png
+media/logos/video/msmpeg4v1.png
+media/logos/video/msmpeg4v2.png
+media/logos/video/ogg.png
+media/logos/video/oggtheora.png
+media/logos/video/quicktime.png
+media/logos/video/real.png
+media/logos/video/realvideo.png
+media/logos/video/rv30.png
+media/logos/video/rv40.png
+media/logos/video/sd.png
+media/logos/video/sdtv.png
+media/logos/video/theora.png
+media/logos/video/v_mpeg2.png
+media/logos/video/vc-1.png
+media/logos/video/vorbis.png
+media/logos/video/vp6f.png
+media/logos/video/wma pro.png
+media/logos/video/wma version 2.png
+media/logos/video/wmahd.png
+media/logos/video/wmapro.png
+media/logos/video/wmav2.png
+media/logos/video/wmv.png
+media/logos/video/wmv2.png
+media/logos/video/wmv3.png
+media/logos/video/wmvhd.png
+media/logos/video/wmvhd_info.png
+media/logos/video/wvc1.png
+media/logos/video/x264.png
+media/logos/video/xvid.png
+media/starblack_rating.png
+media/starblue_rating.png
+media/unwatched_flag.png
+media/unwatched_flag_big.png
+media/watched_flag_big.png
+media/watched_percentage_000.png
+media/watched_percentage_005.png
+media/watched_percentage_010.png
+media/watched_percentage_015.png
+media/watched_percentage_020.png
+media/watched_percentage_025.png
+media/watched_percentage_030.png
+media/watched_percentage_035.png
+media/watched_percentage_040.png
+media/watched_percentage_045.png
+media/watched_percentage_050.png
+media/watched_percentage_055.png
+media/watched_percentage_060.png
+media/watched_percentage_065.png
+media/watched_percentage_070.png
+media/watched_percentage_075.png
+media/watched_percentage_080.png
+media/watched_percentage_085.png
+media/watched_percentage_090.png
+media/watched_percentage_095.png
+media/watched_percentage_100.png
+references.xml

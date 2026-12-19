@@ -24,6 +24,10 @@ Moving Pictures for MediaPortal 1.39 is an unofficial community port.
    `Lucene.Net.dll` merged into `Cornerstone.dll`.
 3. The package dependency on MediaPortal was widened to 1.4.0.0 - 1.999.999.999
    (warning only) and the extension metadata regenerated for MediaPortal 1.39.
+4. The package installs only the plugin-specific Titan skin files (56); the 241
+   upstream Titan base-skin files that exist in MediaPortal 1.39 (including
+   `references.xml`) and `NLog.dll` are not copied, so the 1.39 installation is
+   not overwritten.
 
 The original code is licensed under GPL v3; this port is distributed under the
 same licence.
