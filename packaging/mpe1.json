@@ -1,0 +1,242 @@
+{
+  "name": "Moving Pictures",
+  "id": "284fc21c-86e3-4346-bf31-9e38c75e0242",
+  "version": [
+    1,
+    9,
+    1,
+    0
+  ],
+  "author": "Moving Pictures Team",
+  "homepage": "https://github.com/damienhaynes/moving-pictures",
+  "forum_page": "http://forum.team-mediaportal.com/forums/moving-pictures.284/",
+  "description": "Moving Pictures is a movie management plug-in that focuses on ease of use and flexibility. Point it to your movies collection and Moving Pictures will automatically load media rich details about your movies as quickly as possible with as little user interaction as possible. Once imported you can browse your collection via an easy to use but highly customizable interface.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/_Plugins__Windows_Cornerstone.dll",
+      "dest": "%Plugins%\\Windows\\Cornerstone.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Plugins__Windows_Cornerstone.MP.dll",
+      "dest": "%Plugins%\\Windows\\Cornerstone.MP.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Plugins__Windows_MovingPictures.dll",
+      "dest": "%Plugins%\\Windows\\MovingPictures.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Base__Moving_Pictures_Config.exe",
+      "dest": "%Base%\\Moving Pictures Config.exe",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ca.xml",
+      "dest": "%Language%\\MovingPictures\\ca.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_cs.xml",
+      "dest": "%Language%\\MovingPictures\\cs.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_da.xml",
+      "dest": "%Language%\\MovingPictures\\da.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_de.xml",
+      "dest": "%Language%\\MovingPictures\\de.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_el.xml",
+      "dest": "%Language%\\MovingPictures\\el.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_en-US.xml",
+      "dest": "%Language%\\MovingPictures\\en-US.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_es.xml",
+      "dest": "%Language%\\MovingPictures\\es.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_et.xml",
+      "dest": "%Language%\\MovingPictures\\et.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_fi.xml",
+      "dest": "%Language%\\MovingPictures\\fi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_fr.xml",
+      "dest": "%Language%\\MovingPictures\\fr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_he.xml",
+      "dest": "%Language%\\MovingPictures\\he.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_hi.xml",
+      "dest": "%Language%\\MovingPictures\\hi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_hr.xml",
+      "dest": "%Language%\\MovingPictures\\hr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_hu.xml",
+      "dest": "%Language%\\MovingPictures\\hu.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_id.xml",
+      "dest": "%Language%\\MovingPictures\\id.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_is.xml",
+      "dest": "%Language%\\MovingPictures\\is.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_it.xml",
+      "dest": "%Language%\\MovingPictures\\it.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ko.xml",
+      "dest": "%Language%\\MovingPictures\\ko.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ku.xml",
+      "dest": "%Language%\\MovingPictures\\ku.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_lt.xml",
+      "dest": "%Language%\\MovingPictures\\lt.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_nb.xml",
+      "dest": "%Language%\\MovingPictures\\nb.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_nl.xml",
+      "dest": "%Language%\\MovingPictures\\nl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_no.xml",
+      "dest": "%Language%\\MovingPictures\\no.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_pl.xml",
+      "dest": "%Language%\\MovingPictures\\pl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_pt.xml",
+      "dest": "%Language%\\MovingPictures\\pt.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_pt_BR.xml",
+      "dest": "%Language%\\MovingPictures\\pt_BR.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_pt_PT.xml",
+      "dest": "%Language%\\MovingPictures\\pt_PT.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ru.xml",
+      "dest": "%Language%\\MovingPictures\\ru.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_sk.xml",
+      "dest": "%Language%\\MovingPictures\\sk.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_sl.xml",
+      "dest": "%Language%\\MovingPictures\\sl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_sr.xml",
+      "dest": "%Language%\\MovingPictures\\sr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_sv.xml",
+      "dest": "%Language%\\MovingPictures\\sv.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_tr.xml",
+      "dest": "%Language%\\MovingPictures\\tr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_uk.xml",
+      "dest": "%Language%\\MovingPictures\\uk.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_vi.xml",
+      "dest": "%Language%\\MovingPictures\\vi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_zh-CN.xml",
+      "dest": "%Language%\\MovingPictures\\zh-CN.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_zh.xml",
+      "dest": "%Language%\\MovingPictures\\zh.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_bg.xml",
+      "dest": "%Language%\\MovingPictures\\bg.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ar.xml",
+      "dest": "%Language%\\MovingPictures\\ar.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_ro.xml",
+      "dest": "%Language%\\MovingPictures\\ro.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/_Language__MovingPictures_sq.xml",
+      "dest": "%Language%\\MovingPictures\\sq.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}

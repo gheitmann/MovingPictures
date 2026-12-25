@@ -12,15 +12,17 @@ after release 1.8.4.1 of January 2020).
 
 | Item | Value |
 |---|---|
-| Version | **1.9.0.2** (upstream master; last official release was 1.8.4.1) |
-| Package | `dist/MovingPictures-1.9.0.2-MP139.mpe1` - 102 payload files, 2.28 MB |
+| Version | **1.9.1.0** (upstream master; last official release was 1.8.4.1) |
+| Package | `dist/MovingPictures-1.9.1.0-MP139.mpe1` - 45 payload files, 0.94 MB |
 | Assemblies | `MovingPictures.dll`, `Cornerstone.dll`, `Cornerstone.MP.dll` - all AnyCPU |
-| Skin files | Titan plugin files (56 files) and 41 language files |
+| Skin files | none - the plugin layouts live in the skin packages; the package ships 41 language files |
 | Config launcher | `Moving Pictures Config.exe` (upstream `.NET 4` build), copied to `%Base%` |
 
 Install via MediaPortal Configuration -> *Extensions -> File -> Install package*.
-Only the Titan skin files are shipped - the skin files for other skins come with
-those skins (Titan Extended, aMPed, StreamedMP, ...).
+The package ships only the plugin payload (3 DLLs, the configuration launcher,
+41 language files). The MovingPictures skin layouts and media belong to the skin
+packages (Titan, DefaultWideHD, aMPed, Apollo, StreamedMP, ...); no `%Skin%`
+files are installed by this plugin package since 1.9.1.0.
 
 ## Changes made for the port
 
@@ -42,6 +44,10 @@ those skins (Titan Extended, aMPed, StreamedMP, ...).
   installs `NLog.dll` over the MediaPortal 1.39 assembly. The build script
   `tools/convert_xmp2.py` filters both using `packaging/stock_titan_1.39.txt`.
   `MovingPictures.dll` rebuilt at 1.9.0.2 (no source changes).
+- 1.9.1.0: all `%Skin%` entries removed (the 56 Titan entries of 1.9.0.2 and the
+  per-skin fallback layouts of the 1.9.0.3 audit build); the package keeps the
+  published identity (`284fc21c-86e3-4346-bf31-9e38c75e0242`) and the 45 payload
+  files of 1.9.0.2. Built with `tools/build_mpe1.py` from `packaging/mpe1.json`.
 
 ## Verification
 
