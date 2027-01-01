@@ -1,5 +1,13 @@
 # Moving Pictures for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/damienhaynes/moving-pictures
+- Original author(s): The Moving Pictures team (Army of Darkness, fforde, JohnGalt and contributors); maintainer Damien Haynes (ltfearme)
+- Licence: GNU General Public License v3.0 (stated in AssemblyInfo.cs; no standalone LICENSE file upstream).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Moving Pictures is a movies plug-in for MediaPortal: it watches folders, adds
 movie files automatically, fetches metadata, covers and fanart, and presents the
 collection in a focused movie interface.
