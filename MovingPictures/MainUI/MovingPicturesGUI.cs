@@ -1173,6 +1173,7 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
             GUIListItem layoutItem = new GUIListItem(Translation.ChangeLayout + " ...");
             GUIListItem importerItem = new GUIListItem(String.Format(Translation.ImporterPending, MovingPicturesCore.Importer.MatchesNeedingInput.Count) + " ...");
             GUIListItem movieDetailsItem = new GUIListItem(Translation.ViewMovieDetails + " ...");
+            GUIListItem watchedHistoryItem = new GUIListItem(Translation.WatchedHistory + " ...");
 
             int currID = 1;
 
@@ -1205,6 +1206,9 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
             importerItem.ItemId = currID++;
             dialog.Add(importerItem);
 
+            watchedHistoryItem.ItemId = currID++;
+            dialog.Add(watchedHistoryItem);
+
             // add view movie details menu item if click to play is enabled
             if (!MovingPicturesCore.Settings.ClickShowsDetails && browser.CurrentView != BrowserViewMode.CATEGORIES) {
                 movieDetailsItem.ItemId = currID++;
@@ -1235,6 +1239,9 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
             }
             else if (dialog.SelectedId == movieDetailsItem.ItemId) {
                 browser.CurrentView = BrowserViewMode.DETAILS;
+            }
+            else if (dialog.SelectedId == watchedHistoryItem.ItemId) {
+                showWatchedHistory();
             }
         }
 
@@ -1591,6 +1598,23 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
             }
         }
 
+        private void showWatchedHistory()
+        {
+            IDialogbox dialog = (IDialogbox)GUIWindowManager.GetWindow((int)GUIWindow.Window.WINDOW_DIALOG_MENU);
+            dialog.Reset();
+            dialog.SetHeading(Translation.WatchedHistory);
+
+            DBMovieInfo selectedMovie = browser.SelectedMovie;
+            var history = selectedMovie.WatchedHistory;
+
+            foreach (var item in history) {
+                var detailsItem = new GUIListItem(item.DateWatched.ToString());
+                dialog.Add(detailsItem);
+            }
+
+            dialog.DoModal(GUIWindowManager.ActiveWindow);
+        }
+
         private void CycleArtwork(DBMovieInfo movie, bool cycleBack = false) {
             if (movie == null) return;
 
@@ -1765,6 +1789,13 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
                 bool deleteSuccesful = movie.DeleteFiles();
 
                 if (deleteSuccesful) {
+                    // delete backdrop
+                    string backdropFullPath = movie.BackdropFullPath.Trim();
+                    if (!string.IsNullOrEmpty(backdropFullPath))
+                    {
+                        try { System.IO.File.Delete(backdropFullPath); } catch { }
+                    }
+
                     if (browser.CurrentView == BrowserViewMode.DETAILS)
                         // return to the facade screen
                         browser.CurrentView = browser.PreviousView;

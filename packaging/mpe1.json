@@ -4,14 +4,14 @@
   "version": [
     1,
     9,
-    1,
-    0
+    7,
+    250
   ],
   "author": "Moving Pictures Team",
   "homepage": "https://github.com/damienhaynes/moving-pictures",
   "forum_page": "http://forum.team-mediaportal.com/forums/moving-pictures.284/",
   "description": "Moving Pictures is a movie management plug-in that focuses on ease of use and flexibility. Point it to your movies collection and Moving Pictures will automatically load media rich details about your movies as quickly as possible with as little user interaction as possible. Once imported you can browse your collection via an easy to use but highly customizable interface.",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2027-01-01T00:00:00",
   "files": [
     {
       "local": "packaging/payload/_Plugins__Windows_Cornerstone.dll",
